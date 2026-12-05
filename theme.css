@@ -111,3 +111,6 @@ button:focus-visible,a:focus-visible,.stage:focus-visible{outline-color:#b8c9e2}
 .reader-toolbar{position:relative;display:flex;justify-content:center;align-items:center;gap:18px;max-width:1050px;margin:8px auto 32px;z-index:10}.reader-toolbar .chapter-picker{position:static;min-width:0;margin:0;max-width:620px}.reader-toolbar .reading-modes{flex-shrink:0;margin:0}.reader-toolbar .chapter-panel{top:calc(100% + 16px)}.stage[data-mode=single]{perspective:none}.stage[data-mode=single] .flipbook{filter:drop-shadow(0 12px 22px #0003)}
 @media(max-width:700px){.reader-toolbar{gap:10px}.reader-toolbar .chapter-picker{flex:1}.reader-toolbar .chapter-picker summary{gap:12px;padding:15px 17px}.reader-toolbar .reading-modes button{padding:11px 12px;font-size:13px}.reader-toolbar #chapterSelection{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:17px}.reader-toolbar .picker-chevron{flex-shrink:0}.reader-toolbar .chapter-panel{left:0;right:0}}
 @media(max-width:560px){.reader-toolbar .chapter-number{display:none}}
+
+/* Taller single pages give portrait photographs more room without cropping. */
+.stage[data-mode=single]{aspect-ratio:auto}.stage[data-mode=single] .book-page-content{padding:4%}.stage[data-mode=single] .book-photo img{max-width:100%;max-height:100%;object-fit:contain}

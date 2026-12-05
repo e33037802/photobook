@@ -27,7 +27,7 @@ function buildBook(){
  const anchor=position;if(engine){engine.destroy();engine=null;}stage.replaceChildren();const host=document.createElement('div');host.id='spread';host.className='flipbook';stage.append(host);
  sequence.forEach((i,n)=>{const leaf=document.createElement('div');leaf.className='book-page';leaf.dataset.position=n;const content=document.createElement('div');content.className='book-page-content';const b=document.createElement('button');b.className='book-photo';b.setAttribute('aria-label','放大：'+descriptions[i]);const img=document.createElement('img');img.alt=descriptions[i];img.decoding='async';img.draggable=false;img.dataset.src=photos[i].src;b.append(img);b.onclick=()=>{if(!turning)enlarge(i);};content.append(b);leaf.append(content);host.append(leaf);});
  if(mode==='double'&&sequence.length%2){const blank=document.createElement('div');blank.className='book-page book-blank';blank.setAttribute('aria-hidden','true');host.append(blank);}
- const width=stage.clientWidth,height=width/1.5;
+ stage.dataset.mode=mode;const width=stage.clientWidth,height=mode==='single'?Math.min(width*1.45,window.innerHeight*.82):width/1.5;stage.style.height=height+'px';
  const book=new St.PageFlip(host,{width:mode==='double'?width/2:width,height,size:'fixed',usePortrait:mode==='single',autoSize:false,showCover:false,drawShadow:mode==='double',maxShadowOpacity:.22,flippingTime:reduced.matches?1:650,mobileScrollSupport:false,clickEventForward:true,disableFlipByClick:true,useMouseEvents:mode==='double',showPageCorners:mode==='double'&&!reduced.matches,startPage:anchor});engine=book;
  book.on('flip',e=>{if(engine!==book)return;position=Math.min(e.data,sequence.length-1);syncReader();});
  book.on('changeState',e=>{if(engine!==book)return;turning=e.data==='flipping'||e.data==='user_fold';stage.dataset.turning=String(turning);syncReader();});
@@ -50,7 +50,7 @@ document.addEventListener('keydown',e=>{if(indexDialog.open||lightbox.open||pick
 let singleTouch=null;
 stage.addEventListener('touchstart',e=>{if(mode==='single')singleTouch={x:e.changedTouches[0].clientX,y:e.changedTouches[0].clientY};},{passive:true});
 stage.addEventListener('touchend',e=>{if(mode!=='single'||!singleTouch)return;const dx=e.changedTouches[0].clientX-singleTouch.x,dy=e.changedTouches[0].clientY-singleTouch.y;singleTouch=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5){e.preventDefault();turnPage(dx<0?1:-1);}},{passive:false});
-let resizeFrame=0,lastWidth=0;new ResizeObserver(()=>{const width=stage.clientWidth;if(Math.abs(width-lastWidth)<2)return;lastWidth=width;cancelAnimationFrame(resizeFrame);resizeFrame=requestAnimationFrame(()=>{if(engine&&!turning)buildBook();});}).observe(stage);
+let resizeFrame=0,lastWidth=0;window.addEventListener('resize',()=>{cancelAnimationFrame(resizeFrame);resizeFrame=requestAnimationFrame(()=>{if(engine&&!turning)buildBook();});});new ResizeObserver(()=>{const width=stage.clientWidth;if(Math.abs(width-lastWidth)<2)return;lastWidth=width;cancelAnimationFrame(resizeFrame);resizeFrame=requestAnimationFrame(()=>{if(engine&&!turning)buildBook();});}).observe(stage);
 const ns='http://www.w3.org/2000/svg';
 const mapRegions={
  taiwan:{label:'TAIWAN',bounds:[118.7,123,21.5,26.3]},
