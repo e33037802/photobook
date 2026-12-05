@@ -1,5 +1,5 @@
 # one more sec
 
-A location-based photography collection by stone.photograph.
+A location-based photography collection by Stone.Photograph.
 
-Photographs © stone.photograph. All rights reserved.
+Photographs © Stone.Photograph. All rights reserved.
