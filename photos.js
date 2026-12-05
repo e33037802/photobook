@@ -939,13 +939,13 @@ const photoPlaces = {
   "20260314-A7409713.jpg": "tainan",
   "A7400478.jpg": "tainan",
   "A7400629-已增強-雜訊減少.jpg": "nantou",
-  "A7400816.jpg": "taipei",
-  "A7400827.jpg": "taipei",
-  "A7400849.jpg": "taipei",
-  "A7400859.jpg": "taipei",
-  "A7400872.jpg": "taipei",
-  "A7400895.jpg": "taipei",
-  "A7400913.jpg": "taipei",
+  "A7400816.jpg": "taipei-city",
+  "A7400827.jpg": "taipei-city",
+  "A7400849.jpg": "taipei-city",
+  "A7400859.jpg": "taipei-city",
+  "A7400872.jpg": "taipei-city",
+  "A7400895.jpg": "taipei-city",
+  "A7400913.jpg": "taipei-city",
   "A7402879.jpg": "alishan",
   "A7402886.jpg": "alishan",
   "A7402936.jpg": "alishan",
@@ -1000,7 +1000,7 @@ const photoPlaces = {
   "A7409693.JPG": "banqiao-rally",
   "A7409790.JPG": "banqiao-rally",
   "A7409810.JPG": "banqiao-rally",
-  "20260219-P1050073.jpg": "dadaocheng",
+  "20260219-P1050073.jpg": "taipei-city",
   "20260429-A7402278-已增強-雜訊減少.jpg": "taipei-city",
   "20260429-A7402306.jpg": "taipei-city",
   "20260429-A7402341.jpg": "taipei-city",
@@ -1040,15 +1040,6 @@ const photoPlaces = {
 };
 const photoRegionHints = {};
 const places = {
-  "taipei": {
-    "label": "台北・萬華",
-    "region": "台北・萬華",
-    "lon": 121.5,
-    "lat": 25.03,
-    "mapRegion": "taiwan",
-    "approximate": true,
-    "granularity": "area"
-  },
   "tainan": {
     "label": "台南",
     "region": "台南",
@@ -1192,15 +1183,6 @@ const places = {
     "mapRegion": "taiwan",
     "granularity": "landmark",
     "approximate": false
-  },
-  "dadaocheng": {
-    "label": "大稻埕",
-    "region": "台北・大稻埕",
-    "lon": 121.51,
-    "lat": 25.056,
-    "mapRegion": "taiwan",
-    "approximate": true,
-    "granularity": "area"
   },
   "taipei-city": {
     "label": "台北",
