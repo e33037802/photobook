@@ -1,5 +1,6 @@
 let chapter=0,position=0,mode='double',engine=null,turning=false;
 const sequence=chapters.flatMap(c=>c.spreads.flat());
+const photoLocation=new Map();locations.forEach((loc,li)=>loc.photos.forEach(i=>photoLocation.set(i,li)));
 const photoChapter=new Map();chapters.forEach((c,ci)=>c.spreads.flat().forEach(i=>photoChapter.set(i,ci)));
 const stage=document.querySelector('#stage'),indexDialog=document.querySelector('#indexDialog'),lightbox=document.querySelector('#lightbox'),picker=document.querySelector('#chapterPicker');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
@@ -8,11 +9,11 @@ function hydrate(center){document.querySelectorAll('.book-page[data-position]').
 function syncReader(){
  const items=visiblePhotos(),activeChapters=[...new Set(items.map(i=>photoChapter.get(i)))];chapter=activeChapters[0]||0;
  document.querySelector('#chapterTitle').textContent=activeChapters.map(ci=>chapters[ci].title).join(' / ');
- document.querySelector('#chapterSelection').textContent=activeChapters.map(ci=>chapters[ci].title).join(' / ');
+ const activeLocations=[...new Set(items.map(i=>photoLocation.get(i)))];document.querySelector('#chapterSelection').textContent=activeChapters.length===1?chapters[chapter].title+' · '+activeLocations.map(li=>locations[li].title).join(' / '):activeLocations.map(li=>{const loc=locations[li];return chapters.find(c=>c.id===loc.country).title+' · '+loc.title;}).join(' / ');
  document.querySelector('#chapterNumber').textContent='CHAPTER '+String(chapter+1).padStart(2,'0');
  document.querySelector('#chapterLocation').textContent=activeChapters.map(ci=>chapters[ci].location).join(' / ');
  document.querySelector('#chapterCount').textContent='105 張照片';
- document.querySelectorAll('#chapters button').forEach((b,i)=>b.setAttribute('aria-current',String(activeChapters.includes(i))));
+ document.querySelectorAll('#chapters button').forEach(b=>b.setAttribute('aria-current',String(items.some(i=>photoLocation.get(i)===Number(b.dataset.location)))));
  const end=Math.min(position+(mode==='double'?2:1),sequence.length);
  document.querySelector('#pageLabel').textContent=(mode==='double'&&end>position+1?String(position+1).padStart(2,'0')+'–'+String(end).padStart(2,'0'):String(position+1).padStart(2,'0'))+' / '+sequence.length;
  document.querySelector('#prev').disabled=position===0||turning;
@@ -44,7 +45,7 @@ document.querySelector('#prev').onclick=()=>turnPage(-1);document.querySelector(
 document.querySelector('#modeSingle').onclick=()=>switchMode('single');document.querySelector('#modeDouble').onclick=()=>switchMode('double');
 document.querySelector('#openIndex').onclick=()=>indexDialog.showModal();document.querySelector('#closeIndex').onclick=()=>indexDialog.close();document.querySelector('#closeLightbox').onclick=()=>lightbox.close();
 chapters.forEach(c=>{const section=document.createElement('section');section.className='index-chapter';const h=document.createElement('h3');h.textContent=c.title;const grid=document.createElement('div');grid.className='index-chapter-grid';c.spreads.flat().forEach(i=>{const b=document.createElement('button');b.className='index-item';b.setAttribute('aria-label',descriptions[i]);const img=document.createElement('img');img.src=photos[i].thumb;img.alt=descriptions[i];img.loading='lazy';b.append(img);b.onclick=()=>{indexDialog.close();jumpToPhoto(i);document.querySelector('#book').scrollIntoView({behavior:'smooth'});};grid.append(b);});section.append(h,grid);document.querySelector('#indexGrid').append(section);});
-chapters.forEach((c,i)=>{const b=document.createElement('button');b.textContent=c.title;b.onclick=()=>{switchChapter(i);picker.open=false;picker.querySelector('summary').focus({preventScroll:true});};document.querySelector('#chapters').append(b);});
+chapters.forEach((country,ci)=>{const group=document.createElement('section');group.className='chapter-group';const h=document.createElement('h3');const label=document.createElement('span');label.className='country-chapter-number';label.textContent='CHAPTER '+String(ci+1).padStart(2,'0');h.append(label,document.createTextNode(country.title));group.append(h);locations.forEach((loc,li)=>{if(loc.country!==country.id)return;const b=document.createElement('button');b.textContent=loc.title;b.dataset.location=li;b.onclick=()=>{jumpToPhoto(loc.photos[0]);picker.open=false;picker.querySelector('summary').focus({preventScroll:true});};group.append(b);});document.querySelector('#chapters').append(group);});
 document.addEventListener('click',e=>{if(!picker.contains(e.target))picker.open=false;});picker.addEventListener('keydown',e=>{if(e.key==='Escape'){picker.open=false;picker.querySelector('summary').focus({preventScroll:true});}});
 document.addEventListener('keydown',e=>{if(indexDialog.open||lightbox.open||picker.open||!['ArrowLeft','ArrowRight'].includes(e.key))return;const r=stage.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;e.preventDefault();turnPage(e.key==='ArrowRight'?1:-1);});
 let singleTouch=null;

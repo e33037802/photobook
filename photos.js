@@ -1161,3 +1161,237 @@ const places = {
     "granularity": "area"
   }
 };
+
+const locations = [
+  {
+    "id": "north-coast",
+    "title": "北海岸",
+    "country": "taiwan",
+    "photos": [
+      88
+    ]
+  },
+  {
+    "id": "keelung",
+    "title": "基隆",
+    "country": "taiwan",
+    "photos": [
+      89,
+      95
+    ]
+  },
+  {
+    "id": "taipei",
+    "title": "台北",
+    "country": "taiwan",
+    "photos": [
+      32,
+      38,
+      33,
+      34,
+      35,
+      36,
+      37,
+      0,
+      90,
+      91
+    ]
+  },
+  {
+    "id": "taoyuan",
+    "title": "桃園",
+    "country": "taiwan",
+    "photos": [
+      96
+    ]
+  },
+  {
+    "id": "yilan",
+    "title": "宜蘭",
+    "country": "taiwan",
+    "photos": [
+      102
+    ]
+  },
+  {
+    "id": "nantou",
+    "title": "南投",
+    "country": "taiwan",
+    "photos": [
+      31
+    ]
+  },
+  {
+    "id": "alishan",
+    "title": "阿里山",
+    "country": "taiwan",
+    "photos": [
+      39,
+      40,
+      41,
+      42,
+      43
+    ]
+  },
+  {
+    "id": "lidao",
+    "title": "台東・利稻",
+    "country": "taiwan",
+    "photos": [
+      6,
+      8,
+      7,
+      9,
+      73,
+      79
+    ]
+  },
+  {
+    "id": "tainan",
+    "title": "台南",
+    "country": "taiwan",
+    "photos": [
+      1,
+      3,
+      2,
+      4,
+      5,
+      30,
+      104
+    ]
+  },
+  {
+    "id": "performance",
+    "title": "成發",
+    "country": "taiwan",
+    "photos": [
+      10,
+      11,
+      12,
+      17,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      23,
+      21,
+      22,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ]
+  },
+  {
+    "id": "rally",
+    "title": "造勢晚會",
+    "country": "taiwan",
+    "photos": [
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      74,
+      76,
+      75,
+      77,
+      78,
+      80,
+      84,
+      81,
+      82,
+      83,
+      85,
+      86,
+      87
+    ]
+  },
+  {
+    "id": "kawaguchiko",
+    "title": "河口湖",
+    "country": "japan",
+    "photos": [
+      93,
+      99
+    ]
+  },
+  {
+    "id": "tokyo",
+    "title": "東京",
+    "country": "japan",
+    "photos": [
+      92,
+      98,
+      94,
+      97,
+      100,
+      101,
+      103
+    ]
+  },
+  {
+    "id": "high-tatras",
+    "title": "高塔特拉山",
+    "country": "slovakia",
+    "photos": [
+      53
+    ]
+  },
+  {
+    "id": "budapest",
+    "title": "布達佩斯",
+    "country": "hungary",
+    "photos": [
+      44,
+      45,
+      46,
+      47,
+      49,
+      50,
+      51,
+      48,
+      52
+    ]
+  },
+  {
+    "id": "vienna",
+    "title": "維也納",
+    "country": "austria",
+    "photos": [
+      64,
+      65
+    ]
+  },
+  {
+    "id": "prague",
+    "title": "布拉格",
+    "country": "czechia",
+    "photos": [
+      54,
+      55,
+      56,
+      57,
+      58
+    ]
+  },
+  {
+    "id": "hallstatt",
+    "title": "哈修塔特",
+    "country": "austria",
+    "photos": [
+      60,
+      63,
+      61,
+      62,
+      59
+    ]
+  }
+];

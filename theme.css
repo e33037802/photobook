@@ -114,3 +114,5 @@ button:focus-visible,a:focus-visible,.stage:focus-visible{outline-color:#b8c9e2}
 
 /* Taller single pages give portrait photographs more room without cropping. */
 .stage[data-mode=single]{aspect-ratio:auto}.stage[data-mode=single] .book-page-content{padding:4%}.stage[data-mode=single] .book-photo img{max-width:100%;max-height:100%;object-fit:contain}
+
+.country-chapter-number{display:block;font-family:Oxanium,sans-serif;font-size:11px;letter-spacing:2px;color:#91adbf;margin-bottom:9px}.chapter-group{align-self:start}
