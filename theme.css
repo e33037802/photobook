@@ -100,3 +100,5 @@ button:focus-visible,a:focus-visible,.stage:focus-visible{outline-color:#b8c9e2}
 /* Side-by-side author portrait and introduction. */
 .about-author{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);max-width:1050px;gap:clamp(24px,4vw,60px);align-items:center}.author-photo{grid-column:1;grid-row:1}.author-copy{grid-column:2;grid-row:1;min-width:0}.author-copy h2{font-size:clamp(20px,2.7vw,32px)}
 @media(max-width:700px){.about-author{grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:20px;align-items:start}.author-copy{grid-column:2;grid-row:1}.author-copy h2{font-size:20px;margin:12px 0 16px;overflow-wrap:anywhere}.author-copy>p{font-size:14px;line-height:1.9}.author-photo figcaption{font-size:12px}.instagram-button{font-size:14px;padding:10px 14px;gap:8px}.instagram-button span{display:none}.author-copy .eyebrow{font-size:11px;letter-spacing:2px}}
+
+.author-copy .author-note{font-size:14px;color:#95a1b2;line-height:1.9;margin-top:20px}
