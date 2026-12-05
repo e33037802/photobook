@@ -1,2 +1,5 @@
-# photobook
-a book where I placed my photo
+# EON Photobook
+
+A location-based photography collection.
+
+Photographs © EON. All rights reserved.
