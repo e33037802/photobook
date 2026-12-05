@@ -71,11 +71,11 @@ button:focus-visible,a:focus-visible,.stage:focus-visible{outline-color:#b8c9e2}
 .saloon-title h1{font-family:'Songti TC',serif;font-size:clamp(36px,5vw,72px);font-weight:400;line-height:1.1;letter-spacing:12px;margin:0;color:#fff6e6;text-shadow:0 3px 20px #0008}
 .saloon-enter{position:absolute;right:6%;bottom:43px;font-size:14px;margin:0;color:#f5e6dc;padding:13px 0;text-shadow:0 2px 6px #000}
 .saloon-enter .line{background:#f1b896;width:60px}
-.motion-toggle{position:absolute;right:24px;top:22px;background:#081020bd;border:1px solid #b3acb73d;padding:10px 14px;color:#e0d6df;font-size:12px;letter-spacing:1px;backdrop-filter:blur(4px)}
-.motion-toggle:hover{background:#152031e6}
+
+
 .motion-paused .saloon-glow{animation-play-state:paused}
 @keyframes bar-neon{0%,43%,46%,100%{opacity:.012}44%,47%{opacity:.035}45%{opacity:0}70%{opacity:.025}}
-@media(max-width:700px){.saloon-scene{height:auto;min-height:0;aspect-ratio:4/3}.saloon-title{left:6%;bottom:25px}.saloon-title .eyebrow{font-size:9px;letter-spacing:1.5px;margin-bottom:10px}.saloon-title h1{font-size:35px;letter-spacing:7px}.saloon-enter{right:6%;bottom:23px;font-size:12px;gap:12px}.saloon-enter .line{width:32px}.motion-toggle{right:14px;top:14px;padding:8px 10px;font-size:10px}}
+@media(max-width:700px){.saloon-scene{height:auto;min-height:0;aspect-ratio:4/3}.saloon-title{left:6%;bottom:25px}.saloon-title .eyebrow{font-size:9px;letter-spacing:1.5px;margin-bottom:10px}.saloon-title h1{font-size:35px;letter-spacing:7px}.saloon-enter{right:6%;bottom:23px;font-size:12px;gap:12px}.saloon-enter .line{width:32px}}
 @media(prefers-reduced-motion:reduce){.saloon-glow{animation:none}}
 .stage{width:min(100%,960px,calc((100svh - 180px) * 1.5));max-width:960px}
 @media(max-width:700px){.stage{width:100%}}
