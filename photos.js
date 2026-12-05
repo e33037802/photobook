@@ -527,36 +527,20 @@ const photos = [
 ];
 const chapters = [
   {
-    "id": "north-coast",
-    "title": "北海岸",
-    "location": "北海岸",
+    "id": "taiwan",
+    "title": "台灣",
+    "location": "台灣",
     "mapRegion": "taiwan",
     "spreads": [
       [
         88
-      ]
-    ]
-  },
-  {
-    "id": "keelung",
-    "title": "基隆",
-    "location": "基隆",
-    "mapRegion": "taiwan",
-    "spreads": [
+      ],
       [
         89
       ],
       [
         95
-      ]
-    ]
-  },
-  {
-    "id": "taipei",
-    "title": "台北",
-    "location": "台北",
-    "mapRegion": "taiwan",
-    "spreads": [
+      ],
       [
         32,
         38
@@ -582,48 +566,16 @@ const chapters = [
       ],
       [
         91
-      ]
-    ]
-  },
-  {
-    "id": "taoyuan",
-    "title": "桃園",
-    "location": "桃園",
-    "mapRegion": "taiwan",
-    "spreads": [
+      ],
       [
         96
-      ]
-    ]
-  },
-  {
-    "id": "yilan",
-    "title": "宜蘭",
-    "location": "宜蘭海岸",
-    "mapRegion": "taiwan",
-    "spreads": [
+      ],
       [
         102
-      ]
-    ]
-  },
-  {
-    "id": "nantou",
-    "title": "南投",
-    "location": "南投",
-    "mapRegion": "taiwan",
-    "spreads": [
+      ],
       [
         31
-      ]
-    ]
-  },
-  {
-    "id": "alishan",
-    "title": "阿里山",
-    "location": "阿里山・眠月線",
-    "mapRegion": "taiwan",
-    "spreads": [
+      ],
       [
         39
       ],
@@ -634,15 +586,7 @@ const chapters = [
       [
         42,
         43
-      ]
-    ]
-  },
-  {
-    "id": "lidao",
-    "title": "台東・利稻",
-    "location": "台東・利稻",
-    "mapRegion": "taiwan",
-    "spreads": [
+      ],
       [
         6
       ],
@@ -656,15 +600,7 @@ const chapters = [
       [
         73,
         79
-      ]
-    ]
-  },
-  {
-    "id": "tainan",
-    "title": "台南",
-    "location": "台南",
-    "mapRegion": "taiwan",
-    "spreads": [
+      ],
       [
         1,
         3
@@ -681,15 +617,7 @@ const chapters = [
       ],
       [
         104
-      ]
-    ]
-  },
-  {
-    "id": "performance",
-    "title": "成發",
-    "location": "成果發表",
-    "mapRegion": "taiwan",
-    "spreads": [
+      ],
       [
         10
       ],
@@ -735,15 +663,7 @@ const chapters = [
       ],
       [
         29
-      ]
-    ]
-  },
-  {
-    "id": "rally",
-    "title": "造勢晚會",
-    "location": "造勢晚會",
-    "mapRegion": "taiwan",
-    "spreads": [
+      ],
       [
         66
       ],
@@ -795,9 +715,9 @@ const chapters = [
     ]
   },
   {
-    "id": "kawaguchiko",
-    "title": "河口湖",
-    "location": "日本・河口湖",
+    "id": "japan",
+    "title": "日本",
+    "location": "日本",
     "mapRegion": "japan",
     "spreads": [
       [
@@ -805,15 +725,7 @@ const chapters = [
       ],
       [
         99
-      ]
-    ]
-  },
-  {
-    "id": "tokyo",
-    "title": "東京",
-    "location": "東京",
-    "mapRegion": "japan",
-    "spreads": [
+      ],
       [
         92,
         98
@@ -834,9 +746,9 @@ const chapters = [
     ]
   },
   {
-    "id": "high-tatras",
-    "title": "高塔特拉山",
-    "location": "斯洛伐克・高塔特拉山",
+    "id": "slovakia",
+    "title": "斯洛伐克",
+    "location": "斯洛伐克",
     "mapRegion": "europe",
     "spreads": [
       [
@@ -845,9 +757,9 @@ const chapters = [
     ]
   },
   {
-    "id": "budapest",
-    "title": "布達佩斯",
-    "location": "匈牙利・布達佩斯",
+    "id": "hungary",
+    "title": "匈牙利",
+    "location": "匈牙利",
     "mapRegion": "europe",
     "spreads": [
       [
@@ -876,9 +788,9 @@ const chapters = [
     ]
   },
   {
-    "id": "vienna",
-    "title": "維也納",
-    "location": "奧地利・維也納",
+    "id": "austria",
+    "title": "奧地利",
+    "location": "奧地利",
     "mapRegion": "europe",
     "spreads": [
       [
@@ -886,13 +798,24 @@ const chapters = [
       ],
       [
         65
+      ],
+      [
+        60,
+        63
+      ],
+      [
+        61,
+        62
+      ],
+      [
+        59
       ]
     ]
   },
   {
-    "id": "prague",
-    "title": "布拉格",
-    "location": "捷克・布拉格",
+    "id": "czechia",
+    "title": "捷克",
+    "location": "捷克",
     "mapRegion": "europe",
     "spreads": [
       [
@@ -907,25 +830,6 @@ const chapters = [
       ],
       [
         58
-      ]
-    ]
-  },
-  {
-    "id": "hallstatt",
-    "title": "哈修塔特",
-    "location": "奧地利・哈修塔特",
-    "mapRegion": "europe",
-    "spreads": [
-      [
-        60,
-        63
-      ],
-      [
-        61,
-        62
-      ],
-      [
-        59
       ]
     ]
   }
