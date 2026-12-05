@@ -586,10 +586,109 @@ const chapters = [
     ]
   },
   {
+    "id": "taoyuan",
+    "title": "桃園",
+    "location": "桃園",
+    "mapRegion": "taiwan",
+    "spreads": [
+      [
+        96
+      ]
+    ]
+  },
+  {
+    "id": "yilan",
+    "title": "宜蘭",
+    "location": "宜蘭海岸",
+    "mapRegion": "taiwan",
+    "spreads": [
+      [
+        102
+      ]
+    ]
+  },
+  {
+    "id": "nantou",
+    "title": "南投",
+    "location": "南投",
+    "mapRegion": "taiwan",
+    "spreads": [
+      [
+        31
+      ]
+    ]
+  },
+  {
+    "id": "alishan",
+    "title": "阿里山",
+    "location": "阿里山・眠月線",
+    "mapRegion": "taiwan",
+    "spreads": [
+      [
+        39
+      ],
+      [
+        40,
+        41
+      ],
+      [
+        42,
+        43
+      ]
+    ]
+  },
+  {
+    "id": "lidao",
+    "title": "台東・利稻",
+    "location": "台東・利稻",
+    "mapRegion": "taiwan",
+    "spreads": [
+      [
+        6
+      ],
+      [
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        73,
+        79
+      ]
+    ]
+  },
+  {
+    "id": "tainan",
+    "title": "台南",
+    "location": "台南",
+    "mapRegion": "taiwan",
+    "spreads": [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        5
+      ],
+      [
+        30
+      ],
+      [
+        104
+      ]
+    ]
+  },
+  {
     "id": "performance",
     "title": "成發",
     "location": "成果發表",
-    "mapRegion": "world",
+    "mapRegion": "taiwan",
     "spreads": [
       [
         10
@@ -643,7 +742,7 @@ const chapters = [
     "id": "rally",
     "title": "造勢晚會",
     "location": "造勢晚會",
-    "mapRegion": "world",
+    "mapRegion": "taiwan",
     "spreads": [
       [
         66
@@ -692,97 +791,6 @@ const chapters = [
       [
         86,
         87
-      ]
-    ]
-  },
-  {
-    "id": "taoyuan",
-    "title": "桃園",
-    "location": "桃園",
-    "mapRegion": "taiwan",
-    "spreads": [
-      [
-        96
-      ]
-    ]
-  },
-  {
-    "id": "yilan",
-    "title": "宜蘭",
-    "location": "宜蘭海岸",
-    "mapRegion": "taiwan",
-    "spreads": [
-      [
-        102
-      ]
-    ]
-  },
-  {
-    "id": "alishan",
-    "title": "阿里山",
-    "location": "阿里山・眠月線",
-    "mapRegion": "taiwan",
-    "spreads": [
-      [
-        39
-      ],
-      [
-        40,
-        41
-      ],
-      [
-        42,
-        43
-      ]
-    ]
-  },
-  {
-    "id": "lidao",
-    "title": "台東・利稻",
-    "location": "台東・利稻",
-    "mapRegion": "taiwan",
-    "spreads": [
-      [
-        6
-      ],
-      [
-        8
-      ],
-      [
-        31
-      ],
-      [
-        7,
-        9
-      ],
-      [
-        73,
-        79
-      ]
-    ]
-  },
-  {
-    "id": "tainan",
-    "title": "台南",
-    "location": "台南",
-    "mapRegion": "taiwan",
-    "spreads": [
-      [
-        1,
-        3
-      ],
-      [
-        2,
-        4
-      ],
-      [
-        5
-      ],
-      [
-        30
-      ],
-      [
-        104
       ]
     ]
   },
@@ -930,7 +938,7 @@ const photoPlaces = {
   "20260314-A7409697-已增強-雜訊減少.jpg": "tainan",
   "20260314-A7409713.jpg": "tainan",
   "A7400478.jpg": "tainan",
-  "A7400629-已增強-雜訊減少.jpg": "lidao",
+  "A7400629-已增強-雜訊減少.jpg": "nantou",
   "A7400816.jpg": "taipei",
   "A7400827.jpg": "taipei",
   "A7400849.jpg": "taipei",
@@ -1254,6 +1262,15 @@ const places = {
     "lon": 20.15,
     "lat": 49.17,
     "mapRegion": "europe",
+    "approximate": true,
+    "granularity": "area"
+  },
+  "nantou": {
+    "label": "南投",
+    "region": "南投",
+    "lon": 120.97,
+    "lat": 23.96,
+    "mapRegion": "taiwan",
     "approximate": true,
     "granularity": "area"
   }
