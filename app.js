@@ -4,6 +4,7 @@ const photoLocation=new Map();locations.forEach((loc,li)=>loc.photos.forEach(i=>
 const photoChapter=new Map();chapters.forEach((c,ci)=>c.spreads.flat().forEach(i=>photoChapter.set(i,ci)));
 const stage=document.querySelector('#stage'),indexDialog=document.querySelector('#indexDialog'),lightbox=document.querySelector('#lightbox'),picker=document.querySelector('#chapterPicker');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+document.querySelector('.index-note').textContent='收錄 '+photos.length+' 張照片，依章節瀏覽。點照片回到書頁。';
 const visiblePhotos=()=>sequence.slice(position,Math.min(position+(mode==='double'?2:1),sequence.length));
 function hydrate(center){document.querySelectorAll('.book-page[data-position]').forEach(el=>{if(Math.abs(Number(el.dataset.position)-center)>4)return;const img=el.querySelector('img[data-src]');if(img){img.src=img.dataset.src;delete img.dataset.src;}});}
 function syncReader(){
@@ -12,7 +13,7 @@ function syncReader(){
  const activeLocations=[...new Set(items.map(i=>photoLocation.get(i)))];document.querySelector('#chapterSelection').textContent=activeChapters.length===1?chapters[chapter].title+' · '+activeLocations.map(li=>locations[li].title).join(' / '):activeLocations.map(li=>{const loc=locations[li];return chapters.find(c=>c.id===loc.country).title+' · '+loc.title;}).join(' / ');
  document.querySelector('#chapterNumber').textContent='CHAPTER '+String(chapter+1).padStart(2,'0');
  document.querySelector('#chapterLocation').textContent=activeChapters.map(ci=>chapters[ci].location).join(' / ');
- document.querySelector('#chapterCount').textContent='105 張照片';
+ document.querySelector('#chapterCount').textContent=photos.length+' 張照片';
  document.querySelectorAll('#chapters button').forEach(b=>b.setAttribute('aria-current',String(items.some(i=>photoLocation.get(i)===Number(b.dataset.location)))));
  const end=Math.min(position+(mode==='double'?2:1),sequence.length);
  document.querySelector('#pageLabel').textContent=(mode==='double'&&end>position+1?String(position+1).padStart(2,'0')+'–'+String(end).padStart(2,'0'):String(position+1).padStart(2,'0'))+' / '+sequence.length;

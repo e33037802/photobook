@@ -523,8 +523,144 @@ const photos = [
     "src": "photo-105.jpg",
     "thumb": "thumb-photo-105.jpg",
     "filename": "違規的傻勁-2.jpg"
+  },
+  {
+    "src": "photo-106.jpg",
+    "thumb": "thumb-photo-106.jpg",
+    "filename": "Negative-0-0-1.JPG"
+  },
+  {
+    "src": "photo-107.jpg",
+    "thumb": "thumb-photo-107.jpg",
+    "filename": "Negative-0-0-2.JPG"
+  },
+  {
+    "src": "photo-108.jpg",
+    "thumb": "thumb-photo-108.jpg",
+    "filename": "Negative-0-0-3.JPG"
+  },
+  {
+    "src": "photo-109.jpg",
+    "thumb": "thumb-photo-109.jpg",
+    "filename": "Negative-0-0-5.JPG"
+  },
+  {
+    "src": "photo-110.jpg",
+    "thumb": "thumb-photo-110.jpg",
+    "filename": "Negative-0-0-6.JPG"
+  },
+  {
+    "src": "photo-111.jpg",
+    "thumb": "thumb-photo-111.jpg",
+    "filename": "Negative-0-0-7.JPG"
+  },
+  {
+    "src": "photo-112.jpg",
+    "thumb": "thumb-photo-112.jpg",
+    "filename": "Negative-0-0-10.JPG"
+  },
+  {
+    "src": "photo-113.jpg",
+    "thumb": "thumb-photo-113.jpg",
+    "filename": "negative-0-0-11.JPG"
+  },
+  {
+    "src": "photo-114.jpg",
+    "thumb": "thumb-photo-114.jpg",
+    "filename": "Negative-0-0-12.JPG"
+  },
+  {
+    "src": "photo-115.jpg",
+    "thumb": "thumb-photo-115.jpg",
+    "filename": "Negative-0-0-13.JPG"
+  },
+  {
+    "src": "photo-116.jpg",
+    "thumb": "thumb-photo-116.jpg",
+    "filename": "Negative-0-0-14.JPG"
+  },
+  {
+    "src": "photo-117.jpg",
+    "thumb": "thumb-photo-117.jpg",
+    "filename": "Negative-0-0-16.JPG"
+  },
+  {
+    "src": "photo-118.jpg",
+    "thumb": "thumb-photo-118.jpg",
+    "filename": "negative-0-0-19.JPG"
+  },
+  {
+    "src": "photo-119.jpg",
+    "thumb": "thumb-photo-119.jpg",
+    "filename": "Negative-0-0-20.JPG"
+  },
+  {
+    "src": "photo-120.jpg",
+    "thumb": "thumb-photo-120.jpg",
+    "filename": "negative-0-0-21.JPG"
+  },
+  {
+    "src": "photo-121.jpg",
+    "thumb": "thumb-photo-121.jpg",
+    "filename": "Negative-0-0-22.JPG"
+  },
+  {
+    "src": "photo-122.jpg",
+    "thumb": "thumb-photo-122.jpg",
+    "filename": "Negative-0-0-23.JPG"
+  },
+  {
+    "src": "photo-123.jpg",
+    "thumb": "thumb-photo-123.jpg",
+    "filename": "Negative-0-0-24.JPG"
+  },
+  {
+    "src": "photo-124.jpg",
+    "thumb": "thumb-photo-124.jpg",
+    "filename": "Negative-0-0-25.JPG"
+  },
+  {
+    "src": "photo-125.jpg",
+    "thumb": "thumb-photo-125.jpg",
+    "filename": "Negative-0-0-26.JPG"
+  },
+  {
+    "src": "photo-126.jpg",
+    "thumb": "thumb-photo-126.jpg",
+    "filename": "Negative-0-0-27.JPG"
+  },
+  {
+    "src": "photo-127.jpg",
+    "thumb": "thumb-photo-127.jpg",
+    "filename": "Negative-0-0-28.JPG"
+  },
+  {
+    "src": "photo-128.jpg",
+    "thumb": "thumb-photo-128.jpg",
+    "filename": "Negative-0-0-29.JPG"
+  },
+  {
+    "src": "photo-129.jpg",
+    "thumb": "thumb-photo-129.jpg",
+    "filename": "Negative-0-0-30.JPG"
+  },
+  {
+    "src": "photo-130.jpg",
+    "thumb": "thumb-photo-130.jpg",
+    "filename": "Negative-0-0-31.JPG"
+  },
+  {
+    "src": "photo-131.jpg",
+    "thumb": "thumb-photo-131.jpg",
+    "filename": "Negative-0-0-33.JPG"
+  },
+  {
+    "src": "photo-132.jpg",
+    "thumb": "thumb-photo-132.jpg",
+    "filename": "Negative-0-0-34.JPG"
   }
 ];
+
 const chapters = [
   {
     "id": "taiwan",
@@ -533,95 +669,99 @@ const chapters = [
     "mapRegion": "taiwan",
     "spreads": [
       [
-        88
+        88,
+        123
       ],
       [
-        89
-      ],
-      [
+        89,
         95
+      ],
+      [
+        118,
+        125
       ],
       [
         32,
         38
       ],
       [
-        33
-      ],
-      [
+        33,
         34
       ],
       [
-        35
+        35,
+        36
       ],
       [
-        36,
-        37
-      ],
-      [
+        37,
         0
       ],
       [
-        90
-      ],
-      [
+        90,
         91
       ],
       [
-        96
+        109,
+        111
       ],
       [
+        112,
+        115
+      ],
+      [
+        117,
+        119
+      ],
+      [
+        122,
+        124
+      ],
+      [
+        96,
         102
       ],
       [
+        131,
         31
       ],
       [
-        39
+        39,
+        40
       ],
       [
-        40,
-        41
+        41,
+        42
       ],
       [
-        42,
-        43
-      ],
-      [
+        43,
         6
       ],
       [
-        8
+        8,
+        7
       ],
       [
-        7,
-        9
+        9,
+        73
       ],
       [
-        73,
-        79
+        79,
+        1
       ],
       [
-        1,
-        3
+        3,
+        2
       ],
       [
-        2,
-        4
-      ],
-      [
+        4,
         5
       ],
       [
-        30
-      ],
-      [
+        30,
         104
       ],
       [
-        10
-      ],
-      [
+        10,
         11
       ],
       [
@@ -629,13 +769,11 @@ const chapters = [
         17
       ],
       [
-        13
+        13,
+        14
       ],
       [
-        14,
-        15
-      ],
-      [
+        15,
         16
       ],
       [
@@ -651,27 +789,23 @@ const chapters = [
         22
       ],
       [
-        24
+        24,
+        25
       ],
       [
-        25,
-        26
+        26,
+        27
       ],
       [
-        27,
-        28
-      ],
-      [
+        28,
         29
       ],
       [
-        66
+        66,
+        67
       ],
       [
-        67,
-        68
-      ],
-      [
+        68,
         69
       ],
       [
@@ -679,13 +813,11 @@ const chapters = [
         71
       ],
       [
-        72
+        72,
+        74
       ],
       [
-        74,
-        76
-      ],
-      [
+        76,
         75
       ],
       [
@@ -697,15 +829,11 @@ const chapters = [
         84
       ],
       [
-        81
-      ],
-      [
+        81,
         82
       ],
       [
-        83
-      ],
-      [
+        83,
         85
       ],
       [
@@ -721,9 +849,7 @@ const chapters = [
     "mapRegion": "japan",
     "spreads": [
       [
-        93
-      ],
-      [
+        93,
         99
       ],
       [
@@ -735,9 +861,7 @@ const chapters = [
         97
       ],
       [
-        100
-      ],
-      [
+        100,
         101
       ],
       [
@@ -763,13 +887,11 @@ const chapters = [
     "mapRegion": "europe",
     "spreads": [
       [
-        44
+        44,
+        45
       ],
       [
-        45,
-        46
-      ],
-      [
+        46,
         47
       ],
       [
@@ -777,13 +899,12 @@ const chapters = [
         50
       ],
       [
-        51
-      ],
-      [
+        51,
         48
       ],
       [
-        52
+        52,
+        107
       ]
     ]
   },
@@ -794,10 +915,12 @@ const chapters = [
     "mapRegion": "europe",
     "spreads": [
       [
-        64
+        64,
+        65
       ],
       [
-        65
+        121,
+        106
       ],
       [
         60,
@@ -808,7 +931,20 @@ const chapters = [
         62
       ],
       [
-        59
+        59,
+        116
+      ],
+      [
+        120,
+        126
+      ],
+      [
+        127,
+        128
+      ],
+      [
+        129,
+        130
       ]
     ]
   },
@@ -819,22 +955,164 @@ const chapters = [
     "mapRegion": "europe",
     "spreads": [
       [
-        54
+        54,
+        55
       ],
       [
-        55,
-        56
-      ],
-      [
+        56,
         57
       ],
       [
-        58
+        58,
+        108
+      ],
+      [
+        113,
+        105
+      ],
+      [
+        110,
+        114
       ]
     ]
   }
 ];
-const descriptions = ["海邊・日常的攝影作品","海邊・日常的攝影作品","海邊・日常的攝影作品","海邊・日常的攝影作品","海邊・日常的攝影作品","海邊・日常的攝影作品","山腳下的綠色田野","人群・相聚的攝影作品","人群・相聚的攝影作品","人群・相聚的攝影作品","舞台・聲音的攝影作品","舞台・聲音的攝影作品","舞台・聲音的攝影作品","舞台・聲音的攝影作品","舞台・聲音的攝影作品","舞台・聲音的攝影作品","舞台・聲音的攝影作品","舞台・聲音的攝影作品","舞台・聲音的攝影作品","舞台・聲音的攝影作品","舞台・聲音的攝影作品","舞台・聲音的攝影作品","舞台・聲音的攝影作品","舞台・聲音的攝影作品","舞台・聲音的攝影作品","舞台・聲音的攝影作品","舞台・聲音的攝影作品","舞台・聲音的攝影作品","舞台・聲音的攝影作品","舞台・聲音的攝影作品","海邊・日常的攝影作品","星空下的營地","藍天下的廟宇屋簷","站在廟前的背影","深色屋簷框住藍天與廟宇屋頂","樹下工作的兩人","從巷口望進街邊店面","街上騎乘機車的人","屋簷之間的龍形裝飾","藍天下透光的紅葉","陽光穿過森林","鐵軌通向隧道外的綠意","站在森林鐵橋上張開雙臂的人","坐在鐵軌上的人","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","沿途・城與山的攝影作品","人群・相聚的攝影作品","人群・相聚的攝影作品","人群・相聚的攝影作品","人群・相聚的攝影作品","人群・相聚的攝影作品","人群・相聚的攝影作品","人群・相聚的攝影作品","山稜上方的銀河","人群・相聚的攝影作品","人群・相聚的攝影作品","人群・相聚的攝影作品","人群・相聚的攝影作品","人群・相聚的攝影作品","樹影與山稜上方的星空","人群・相聚的攝影作品","人群・相聚的攝影作品","人群・相聚的攝影作品","人群・相聚的攝影作品","人群・相聚的攝影作品","人群・相聚的攝影作品","人群・相聚的攝影作品","人群・相聚的攝影作品","海邊・日常的攝影作品","海邊・日常的攝影作品","海邊・日常的攝影作品","海邊・日常的攝影作品","深藍色發光裝置","鳥居後方的雪山","遠方・街景的攝影作品","海邊・日常的攝影作品","海邊・日常的攝影作品","遠方・街景的攝影作品","彩色燈光中的人物","遠方・街景的攝影作品","遠方・街景的攝影作品","夜色中發光的鐵塔","海邊・日常的攝影作品","俯身在樹叢覓食的鳥","海堤邊騎單車的人"];
+
+const descriptions = [
+  "海邊・日常的攝影作品",
+  "海邊・日常的攝影作品",
+  "海邊・日常的攝影作品",
+  "海邊・日常的攝影作品",
+  "海邊・日常的攝影作品",
+  "海邊・日常的攝影作品",
+  "山腳下的綠色田野",
+  "人群・相聚的攝影作品",
+  "人群・相聚的攝影作品",
+  "人群・相聚的攝影作品",
+  "舞台・聲音的攝影作品",
+  "舞台・聲音的攝影作品",
+  "舞台・聲音的攝影作品",
+  "舞台・聲音的攝影作品",
+  "舞台・聲音的攝影作品",
+  "舞台・聲音的攝影作品",
+  "舞台・聲音的攝影作品",
+  "舞台・聲音的攝影作品",
+  "舞台・聲音的攝影作品",
+  "舞台・聲音的攝影作品",
+  "舞台・聲音的攝影作品",
+  "舞台・聲音的攝影作品",
+  "舞台・聲音的攝影作品",
+  "舞台・聲音的攝影作品",
+  "舞台・聲音的攝影作品",
+  "舞台・聲音的攝影作品",
+  "舞台・聲音的攝影作品",
+  "舞台・聲音的攝影作品",
+  "舞台・聲音的攝影作品",
+  "舞台・聲音的攝影作品",
+  "海邊・日常的攝影作品",
+  "星空下的營地",
+  "藍天下的廟宇屋簷",
+  "站在廟前的背影",
+  "深色屋簷框住藍天與廟宇屋頂",
+  "樹下工作的兩人",
+  "從巷口望進街邊店面",
+  "街上騎乘機車的人",
+  "屋簷之間的龍形裝飾",
+  "藍天下透光的紅葉",
+  "陽光穿過森林",
+  "鐵軌通向隧道外的綠意",
+  "站在森林鐵橋上張開雙臂的人",
+  "坐在鐵軌上的人",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "沿途・城與山的攝影作品",
+  "人群・相聚的攝影作品",
+  "人群・相聚的攝影作品",
+  "人群・相聚的攝影作品",
+  "人群・相聚的攝影作品",
+  "人群・相聚的攝影作品",
+  "人群・相聚的攝影作品",
+  "人群・相聚的攝影作品",
+  "山稜上方的銀河",
+  "人群・相聚的攝影作品",
+  "人群・相聚的攝影作品",
+  "人群・相聚的攝影作品",
+  "人群・相聚的攝影作品",
+  "人群・相聚的攝影作品",
+  "樹影與山稜上方的星空",
+  "人群・相聚的攝影作品",
+  "人群・相聚的攝影作品",
+  "人群・相聚的攝影作品",
+  "人群・相聚的攝影作品",
+  "人群・相聚的攝影作品",
+  "人群・相聚的攝影作品",
+  "人群・相聚的攝影作品",
+  "人群・相聚的攝影作品",
+  "海邊・日常的攝影作品",
+  "海邊・日常的攝影作品",
+  "海邊・日常的攝影作品",
+  "海邊・日常的攝影作品",
+  "深藍色發光裝置",
+  "鳥居後方的雪山",
+  "遠方・街景的攝影作品",
+  "海邊・日常的攝影作品",
+  "海邊・日常的攝影作品",
+  "遠方・街景的攝影作品",
+  "彩色燈光中的人物",
+  "遠方・街景的攝影作品",
+  "遠方・街景的攝影作品",
+  "夜色中發光的鐵塔",
+  "海邊・日常的攝影作品",
+  "俯身在樹叢覓食的鳥",
+  "海堤邊騎單車的人",
+  "白牆教堂與紅瓦屋頂",
+  "山頂十字架下的人群",
+  "巷弄裡的鱷魚壁畫",
+  "服飾店裡的合照",
+  "布行裡的日常",
+  "河岸木橋與紅瓦修道院",
+  "觀眾手機裡的舞台",
+  "樹蔭下的鞦韆",
+  "城市草地上的午後",
+  "廣場上的粉色建築",
+  "廟口祈願的人們",
+  "林間望向湖與群山",
+  "公園裡的籃球場",
+  "餐廳裡的人群",
+  "木製遊具間的午後",
+  "晨光裡的湖畔倒影",
+  "藍天下的黃色吊車",
+  "街邊的片刻",
+  "海邊舉起相機的背影",
+  "街邊燃起的炭火",
+  "鐵門、機車與小店",
+  "湖岸邊的旗與山影",
+  "藍色湖面與岩壁",
+  "山影下的一艘小船",
+  "山與湖之間的小鎮",
+  "夕光裡的湖畔尖塔",
+  "港口暮色"
+];
+
 const photoPlaces = {
   "20260313-A7409602.jpg": "tainan",
   "20260314-A7409650.jpg": "tainan",
@@ -940,9 +1218,38 @@ const photoPlaces = {
   "Negative-0-0-36.jpg": "taipei-city",
   "Negative-0-0-9.jpg": "taipei-city",
   "once a sunet.jpg": "keelung",
-  "once a sunet1.jpg": "taoyuan"
+  "once a sunet1.jpg": "taoyuan",
+  "Negative-0-0-1.JPG": "ceske-budejovice",
+  "Negative-0-0-2.JPG": "krippenstein",
+  "Negative-0-0-3.JPG": "budapest",
+  "Negative-0-0-5.JPG": "prague",
+  "Negative-0-0-6.JPG": "taipei-city",
+  "Negative-0-0-7.JPG": "ceske-budejovice",
+  "Negative-0-0-10.JPG": "taipei-city",
+  "negative-0-0-11.JPG": "taipei-city",
+  "Negative-0-0-12.JPG": "prague",
+  "Negative-0-0-13.JPG": "ceske-budejovice",
+  "Negative-0-0-14.JPG": "taipei-city",
+  "Negative-0-0-16.JPG": "hallstatt",
+  "negative-0-0-19.JPG": "taipei-city",
+  "Negative-0-0-20.JPG": "keelung",
+  "negative-0-0-21.JPG": "taipei-city",
+  "Negative-0-0-22.JPG": "hallstatt",
+  "Negative-0-0-23.JPG": "vienna",
+  "Negative-0-0-24.JPG": "taipei-city",
+  "Negative-0-0-25.JPG": "north-coast",
+  "Negative-0-0-26.JPG": "taipei-city",
+  "Negative-0-0-27.JPG": "keelung",
+  "Negative-0-0-28.JPG": "hallstatt",
+  "Negative-0-0-29.JPG": "hallstatt",
+  "Negative-0-0-30.JPG": "hallstatt",
+  "Negative-0-0-31.JPG": "hallstatt",
+  "Negative-0-0-33.JPG": "hallstatt",
+  "Negative-0-0-34.JPG": "yilan-coast"
 };
+
 const photoRegionHints = {};
+
 const places = {
   "tainan": {
     "label": "台南",
@@ -1159,6 +1466,24 @@ const places = {
     "mapRegion": "taiwan",
     "approximate": true,
     "granularity": "area"
+  },
+  "ceske-budejovice": {
+    "label": "百威鎮",
+    "region": "捷克・百威鎮",
+    "lon": 14.47,
+    "lat": 48.97,
+    "mapRegion": "europe",
+    "approximate": true,
+    "granularity": "city"
+  },
+  "krippenstein": {
+    "label": "Krippenstein",
+    "region": "奧地利・達赫施坦・Krippenstein",
+    "lon": 13.69,
+    "lat": 47.52,
+    "mapRegion": "europe",
+    "approximate": true,
+    "granularity": "area"
   }
 };
 
@@ -1168,7 +1493,8 @@ const locations = [
     "title": "北海岸",
     "country": "taiwan",
     "photos": [
-      88
+      88,
+      123
     ]
   },
   {
@@ -1177,7 +1503,9 @@ const locations = [
     "country": "taiwan",
     "photos": [
       89,
-      95
+      95,
+      118,
+      125
     ]
   },
   {
@@ -1194,7 +1522,15 @@ const locations = [
       37,
       0,
       90,
-      91
+      91,
+      109,
+      111,
+      112,
+      115,
+      117,
+      119,
+      122,
+      124
     ]
   },
   {
@@ -1210,7 +1546,8 @@ const locations = [
     "title": "宜蘭",
     "country": "taiwan",
     "photos": [
-      102
+      102,
+      131
     ]
   },
   {
@@ -1358,7 +1695,8 @@ const locations = [
       50,
       51,
       48,
-      52
+      52,
+      107
     ]
   },
   {
@@ -1367,19 +1705,16 @@ const locations = [
     "country": "austria",
     "photos": [
       64,
-      65
+      65,
+      121
     ]
   },
   {
-    "id": "prague",
-    "title": "布拉格",
-    "country": "czechia",
+    "id": "dachstein",
+    "title": "達赫施坦",
+    "country": "austria",
     "photos": [
-      54,
-      55,
-      56,
-      57,
-      58
+      106
     ]
   },
   {
@@ -1391,7 +1726,38 @@ const locations = [
       63,
       61,
       62,
-      59
+      59,
+      116,
+      120,
+      126,
+      127,
+      128,
+      129,
+      130
+    ]
+  },
+  {
+    "id": "prague",
+    "title": "布拉格",
+    "country": "czechia",
+    "photos": [
+      54,
+      55,
+      56,
+      57,
+      58,
+      108,
+      113
+    ]
+  },
+  {
+    "id": "ceske-budejovice",
+    "title": "百威鎮",
+    "country": "czechia",
+    "photos": [
+      105,
+      110,
+      114
     ]
   }
 ];
