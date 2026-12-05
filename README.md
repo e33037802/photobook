@@ -1,5 +1,5 @@
-# EON Photobook
+# one more sec
 
-A location-based photography collection.
+A location-based photography collection by stone.photograph.
 
-Photographs © EON. All rights reserved.
+Photographs © stone.photograph. All rights reserved.

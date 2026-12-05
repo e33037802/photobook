@@ -79,3 +79,11 @@ button:focus-visible,a:focus-visible,.stage:focus-visible{outline-color:#b8c9e2}
 @media(prefers-reduced-motion:reduce){.saloon-glow{animation:none}}
 .stage{width:min(100%,960px,calc((100svh - 180px) * 1.5));max-width:960px}
 @media(max-width:700px){.stage{width:100%}}
+
+/* one more sec: single-image reader and author introduction */
+.saloon-title h1{font-family:"Helvetica Neue",Arial,sans-serif;font-size:clamp(38px,6vw,84px);letter-spacing:-.055em;font-weight:400}
+.brand{font-size:clamp(18px,2.2vw,26px);letter-spacing:-.045em}
+.about-author{max-width:1050px;margin:100px auto 25px;padding-top:60px;border-top:1px solid #263243;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,70px);align-items:center;text-align:left}
+.author-photo{margin:0}.author-photo img{display:block;width:100%;height:auto}.author-photo figcaption{margin-top:14px;color:#95a1b2;font-size:14px;line-height:1.8}
+.author-copy .eyebrow{color:#95a1b2}.author-copy h2{font-size:clamp(24px,3vw,36px);font-weight:400;letter-spacing:-.04em;margin:16px 0 24px}.author-copy>p:last-child{font-size:16px;line-height:2;color:#d6dce5}
+@media(max-width:700px){.saloon-title{bottom:75px}.saloon-title h1{font-size:clamp(38px,10vw,62px);letter-spacing:-.055em}.nav nav{gap:16px}.about-author{grid-template-columns:1fr;margin-top:65px;padding-top:36px;gap:28px}.author-copy{grid-row:1}.footer{flex-wrap:wrap;gap:20px}.nav .brand{font-size:18px}}
