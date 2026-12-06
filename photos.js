@@ -669,16 +669,16 @@ const chapters = [
     "mapRegion": "taiwan",
     "spreads": [
       [
-        88,
-        123
-      ],
-      [
         89,
         95
       ],
       [
         118,
         125
+      ],
+      [
+        88,
+        123
       ],
       [
         32,
@@ -1489,15 +1489,6 @@ const places = {
 
 const locations = [
   {
-    "id": "north-coast",
-    "title": "北海岸",
-    "country": "taiwan",
-    "photos": [
-      88,
-      123
-    ]
-  },
-  {
     "id": "keelung",
     "title": "基隆",
     "country": "taiwan",
@@ -1506,6 +1497,15 @@ const locations = [
       95,
       118,
       125
+    ]
+  },
+  {
+    "id": "north-coast",
+    "title": "北海岸",
+    "country": "taiwan",
+    "photos": [
+      88,
+      123
     ]
   },
   {
